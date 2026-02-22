@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Abdul Rahim 👋
 
-<!--
-**Abdulrahim-dev302/Abdulrahim-dev302** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Web Developer  
+🚀 Passionate about building scalable web applications  
+🌍 Based in Pakistan  
 
-Here are some ideas to get you started:
+ 🛠 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 📫 Contact
+rahim.dev17@gmail.com
